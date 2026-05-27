@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vertex Chem | Industry Solutions</title>
     
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     
+    <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
@@ -447,7 +449,7 @@
         /* --- Mobile Responsiveness --- */
         @media (max-width: 768px) {
             .nav-links {
-                display: none; /* Hide navigation links on mobile as requested */
+                display: none;
             }
 
             .hero h1 {
@@ -476,26 +478,29 @@
 </head>
 <body>
 
+    <!-- Header -->
     <header>
         <a href="#" class="logo brand-font">
             <span class="vertex">VERTEX</span><span class="chem">CHEM</span>
         </a>
         <ul class="nav-links">
             <li><a href="#">Home</a></li>
-            <li><a href="#about">About</a></li>
             <li><a href="#solutions">Solutions</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact-info">Contact Info</a></li>
             <li>
                 <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
                     <i class="fa-solid fa-moon"></i>
                 </button>
             </li>
         </ul>
+        <!-- Mobile Toggle (Visible when nav-links are hidden) -->
         <button class="theme-toggle mobile-only" id="theme-toggle-mobile" style="display: none;" aria-label="Toggle Dark Mode">
             <i class="fa-solid fa-moon"></i>
         </button>
     </header>
 
+    <!-- Hero Section -->
     <section class="hero">
         <div class="water-drop"></div>
         <h1>VERTEX CHEM</h1>
@@ -516,6 +521,7 @@
             </div>
         </div>
 
+        <!-- Dynamic SVG Wave -->
         <div class="wave-container">
             <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
                 <path d="M0,160L48,176C96,192,192,224,288,213.3C384,203,480,149,576,144C672,139,768,181,864,186.7C960,192,1056,160,1152,149.3C1248,139,1344,149,1392,154.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
@@ -523,6 +529,7 @@
         </div>
     </section>
 
+    <!-- Services Section -->
     <section id="solutions">
         <h2 class="section-title">Industry Solutions</h2>
         <div class="services-grid">
@@ -554,6 +561,7 @@
         </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="contact">
         <h2 class="section-title">Partner With Us</h2>
         <div class="contact-container">
@@ -575,6 +583,7 @@
         </div>
     </section>
 
+    <!-- Footer -->
     <footer>
         <div class="footer-grid">
             <div class="footer-col">
@@ -594,13 +603,14 @@
                 <h4>Quick Links</h4>
                 <ul class="footer-links">
                     <li><a href="#">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
                     <li><a href="#solutions">Industry Solutions</a></li>
                     <li><a href="#contact">Get a Quote</a></li>
+                    <li><a href="#contact-info">Contact Info</a></li>
                 </ul>
             </div>
 
-            <div class="footer-col">
+            <!-- Added ID here for the Contact Info anchor -->
+            <div class="footer-col" id="contact-info">
                 <h4>Contact Info</h4>
                 <ul class="footer-links contact-info">
                     <li>
@@ -623,6 +633,7 @@
         </div>
     </footer>
 
+    <!-- JavaScript for Theme Toggle -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const toggleBtns = document.querySelectorAll('.theme-toggle');
